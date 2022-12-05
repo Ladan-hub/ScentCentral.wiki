@@ -3,8 +3,6 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| firstName   | varchar     | not null              |
-| lastName       | varchar    | not null     |
 | email    | varchar     | not null, unique              |
 | userName    | varchar     | not null, unique          |
 | password    | varchar     | not null, unique          |
@@ -31,6 +29,7 @@
 |--------------|-----------|-----------------------|
 | id           | integer   | not null, primary key |
 | content     | string    | not null              |
+| stars    | int    | not null              |
 | userId       | integer   | not null, foreign key |             
 | boutiqueId    | integer   | not null, foreign key |
 
@@ -39,6 +38,6 @@
 * `boutiqueId ` references `Boutiques` table
 
 
+<img width="920" alt="Screen Shot 2022-12-05 at 12 30 30 PM" src="https://user-images.githubusercontent.com/77522504/205737193-d112cc53-6303-420f-84d6-8de2c154b729.png">
 
 
-<img width="824" alt="Screen Shot 2022-09-28 at 12 24 18 AM" src="https://user-images.githubusercontent.com/77522504/192633354-56b30b4b-9a09-401b-95c1-abd7db172869.png">
