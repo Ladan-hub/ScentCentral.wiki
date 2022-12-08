@@ -38,6 +38,20 @@
 * `boutiqueId ` references `Boutiques` table
 
 
-<img width="920" alt="Screen Shot 2022-12-05 at 12 30 30 PM" src="https://user-images.githubusercontent.com/77522504/205737193-d112cc53-6303-420f-84d6-8de2c154b729.png">
+## Perfumes
+
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| id           | integer   | not null, primary key |
+| name     | string    | not null              |
+| numberAvailable    | integer    | not null              |
+| perfumeImgUrl      | string   | not null|             
+| boutiqueId    | integer   | not null, foreign key |
+
+* `boutiqueId ` references `Boutiques` table
+
+
+<img width="1191" alt="Screen Shot 2022-12-07 at 5 21 33 PM" src="https://user-images.githubusercontent.com/77522504/206332976-a91133af-b6a5-4b9f-b4ad-2c04c80a097b.png">
+
 
 
