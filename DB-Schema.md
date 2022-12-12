@@ -50,6 +50,19 @@
 
 * `boutiqueId ` references `Boutiques` table
 
+## Bookings
+
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| id           | integer   | not null, primary key |
+| boutiqueId     | integer    | not null foreign key             |
+| userId    | integer    | not null   foreign key           |
+| startDate      | date   | not null|             
+| endDate   | date   | not null  |
+
+* `boutiqueId ` references `Boutiques` table
+* `userId` references `Users` table
+
 
 
 
