@@ -55,8 +55,8 @@
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
 | id           | integer   | not null, primary key |
-| boutiqueId     | integer    | not null foreign key             |
-| userId    | integer    | not null   foreign key           |
+| boutiqueId     | integer    | not null, foreign key             |
+| userId    | integer    | not null,   foreign key           |
 | startDate      | date   | not null|             
 | endDate   | date   | not null  |
 
