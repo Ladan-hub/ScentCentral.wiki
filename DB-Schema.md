@@ -51,7 +51,8 @@
 * `boutiqueId ` references `Boutiques` table
 
 
-<img width="1191" alt="Screen Shot 2022-12-07 at 5 21 33 PM" src="https://user-images.githubusercontent.com/77522504/206332976-a91133af-b6a5-4b9f-b4ad-2c04c80a097b.png">
 
+
+<img width="1151" alt="Screen Shot 2022-12-12 at 12 51 25 PM" src="https://user-images.githubusercontent.com/77522504/207151915-5932b2e1-f2c9-4dfc-96fc-291f10ffe58d.png">
 
 
