@@ -29,7 +29,6 @@
 |--------------|-----------|-----------------------|
 | id           | integer   | not null, primary key |
 | content     | string    | not null              |
-| stars    | integer    | not null              |
 | userId       | integer   | not null, foreign key |             
 | boutiqueId    | integer   | not null, foreign key |
 
